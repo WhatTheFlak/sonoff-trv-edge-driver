@@ -1,0 +1,44 @@
+name: sonoff-trvzb-ext
+components:
+  - id: main
+    capabilities:
+      - id: temperatureMeasurement
+        version: 1
+      - id: thermostatHeatingSetpoint
+        version: 1
+      - id: thermostatMode
+        version: 1
+      - id: thermostatOperatingState
+        version: 1
+      - id: battery
+        version: 1
+      - id: refresh
+        version: 1
+    categories:
+      - name: Thermostat
+metadata:
+  mnmn: SmartThingsCommunity
+  vid: ae93e057-9f57-3cf0-94f6-bb1fcadaa6ca
+preferences:
+  - preferenceId: cloudevent55845.useExternal
+    explicit: true
+  - preferenceId: cloudevent55845.sensorSlot
+    explicit: true
+  - preferenceId: cloudevent55845.syncInterval
+    explicit: true
+  - preferenceId: cloudevent55845.smartControl
+    explicit: true
+  - preferenceId: cloudevent55845.valveOpen
+    explicit: true
+  - preferenceId: cloudevent55845.valveIdle
+    explicit: true
+  - preferenceId: cloudevent55845.tempAccuracy
+    explicit: true
+  - preferenceId: cloudevent55845.childLock
+    explicit: true
+  - preferenceId: cloudevent55845.openWindow
+    explicit: true
+  - preferenceId: cloudevent55845.screenDirection
+    explicit: true
+  - preferenceId: cloudevent55845.localTempCalibration
+    explicit: true

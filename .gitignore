@@ -1,0 +1,5 @@
+# Local device dumps and account-specific files
+zigbee-devices.json
+channel.json
+# Unused custom capability from an earlier version
+capabilities/temperatureSource*.json

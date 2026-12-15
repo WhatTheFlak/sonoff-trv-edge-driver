@@ -1,0 +1,6 @@
+{
+  "tag": "pl",
+  "label": "Kalibracja czujnika głowicy (°C)",
+  "description": "Korekta wbudowanego czujnika głowicy. Ma znaczenie, gdy zewnętrzny termometr jest wyłączony.",
+  "options": {}
+}

@@ -1,0 +1,6 @@
+{
+  "tag": "pl",
+  "label": "Otwarcie przy grzaniu (%)",
+  "description": "Tylko przy wyłączonym PID. Mniej = łagodniejsze grzanie.",
+  "options": {}
+}

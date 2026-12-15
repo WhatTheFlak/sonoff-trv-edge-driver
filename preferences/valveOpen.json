@@ -1,0 +1,12 @@
+{
+  "name": "valveOpen",
+  "title": "Valve opening while heating (%)",
+  "description": "Only with PID off. Lower = gentler heating.",
+  "required": false,
+  "preferenceType": "integer",
+  "definition": {
+    "minimum": 0,
+    "maximum": 100,
+    "default": 100
+  }
+}

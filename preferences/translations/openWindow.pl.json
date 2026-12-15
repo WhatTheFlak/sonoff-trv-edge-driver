@@ -1,0 +1,6 @@
+{
+  "tag": "pl",
+  "label": "Wykrywanie otwartego okna",
+  "description": "Głowica przestaje grzać, gdy temperatura spadnie o ponad 1,5 °C w 5 minut.",
+  "options": {}
+}

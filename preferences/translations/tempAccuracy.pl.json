@@ -1,0 +1,22 @@
+{
+  "tag": "pl",
+  "label": "Dokładność (histereza)",
+  "description": "Tylko przy wyłączonym PID. O ile temperatura musi spaść poniżej nastawy, żeby zawór się otworzył.",
+  "options": {
+    "p02": {
+      "label": "0,2 °C"
+    },
+    "p04": {
+      "label": "0,4 °C"
+    },
+    "p06": {
+      "label": "0,6 °C"
+    },
+    "p08": {
+      "label": "0,8 °C"
+    },
+    "p10": {
+      "label": "1,0 °C"
+    }
+  }
+}

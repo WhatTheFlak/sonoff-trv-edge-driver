@@ -1,0 +1,16 @@
+{
+  "name": "screenDirection",
+  "title": "Screen orientation",
+  "description": "Rotates the valve display.",
+  "required": false,
+  "preferenceType": "enumeration",
+  "definition": {
+    "options": {
+      "r0": "0°",
+      "r90": "90°",
+      "r180": "180°",
+      "r270": "270°"
+    },
+    "default": "r0"
+  }
+}

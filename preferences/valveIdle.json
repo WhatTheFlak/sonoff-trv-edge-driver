@@ -1,0 +1,12 @@
+{
+  "name": "valveIdle",
+  "title": "Valve opening while idle (%)",
+  "description": "Only with PID off. 0 = valve closed when not heating.",
+  "required": false,
+  "preferenceType": "integer",
+  "definition": {
+    "minimum": 0,
+    "maximum": 100,
+    "default": 0
+  }
+}

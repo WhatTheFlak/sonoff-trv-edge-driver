@@ -1,0 +1,19 @@
+{
+  "tag": "pl",
+  "label": "Obrót ekranu",
+  "description": "Obraca wyświetlacz głowicy.",
+  "options": {
+    "r0": {
+      "label": "0°"
+    },
+    "r90": {
+      "label": "90°"
+    },
+    "r180": {
+      "label": "180°"
+    },
+    "r270": {
+      "label": "270°"
+    }
+  }
+}

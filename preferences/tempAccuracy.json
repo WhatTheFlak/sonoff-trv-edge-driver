@@ -1,0 +1,17 @@
+{
+  "name": "tempAccuracy",
+  "title": "Temperature accuracy (hysteresis)",
+  "description": "Only with PID off. How far the temperature must drop below the setpoint before the valve opens.",
+  "required": false,
+  "preferenceType": "enumeration",
+  "definition": {
+    "options": {
+      "p02": "0.2 °C",
+      "p04": "0.4 °C",
+      "p06": "0.6 °C",
+      "p08": "0.8 °C",
+      "p10": "1.0 °C"
+    },
+    "default": "p10"
+  }
+}

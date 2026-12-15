@@ -1,0 +1,10 @@
+{
+  "name": "useExternal",
+  "title": "External temperature sensor",
+  "description": "Regulate by the external sensor instead of the valve's built-in sensor.",
+  "required": false,
+  "preferenceType": "boolean",
+  "definition": {
+    "default": true
+  }
+}

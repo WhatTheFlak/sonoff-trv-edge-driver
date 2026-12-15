@@ -1,0 +1,6 @@
+{
+  "tag": "pl",
+  "label": "Płynna regulacja (PID)",
+  "description": "Głowica sama dobiera stopień otwarcia zaworu. Gdy włączona, trzy ustawienia poniżej nie działają.",
+  "options": {}
+}

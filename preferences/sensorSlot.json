@@ -1,0 +1,21 @@
+{
+  "name": "sensorSlot",
+  "title": "Temperature sensor",
+  "description": "Sensor with this number (set in the sensor's own settings). Automatic = the only sensor on this driver.",
+  "required": false,
+  "preferenceType": "enumeration",
+  "definition": {
+    "options": {
+      "auto": "Automatic (only sensor)",
+      "s1": "Sensor 1",
+      "s2": "Sensor 2",
+      "s3": "Sensor 3",
+      "s4": "Sensor 4",
+      "s5": "Sensor 5",
+      "s6": "Sensor 6",
+      "s7": "Sensor 7",
+      "s8": "Sensor 8"
+    },
+    "default": "auto"
+  }
+}

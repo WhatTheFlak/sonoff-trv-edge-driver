@@ -1,0 +1,12 @@
+{
+  "name": "syncInterval",
+  "title": "Temperature sync interval (min)",
+  "description": "How often to resend the sensor temperature to the valve even when unchanged. Changes are sent immediately.",
+  "required": false,
+  "preferenceType": "integer",
+  "definition": {
+    "minimum": 1,
+    "maximum": 60,
+    "default": 10
+  }
+}

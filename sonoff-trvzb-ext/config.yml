@@ -1,0 +1,6 @@
+name: 'SONOFF TRV with external sensor'
+packageKey: 'sonoff-trvzb-ext'
+permissions:
+  zigbee: {}
+description: "SONOFF TRVZB / TRV-ZBT radiator valves regulated by an external Zigbee temperature sensor (e.g. SNZB-02P), locally on the hub"
+vendorSupportInformation: "https://community.smartthings.com"

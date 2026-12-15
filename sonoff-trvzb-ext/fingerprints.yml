@@ -1,0 +1,39 @@
+zigbeeManufacturer:
+  - id: "SONOFF/TRVZB"
+    deviceLabel: SONOFF TRVZB
+    manufacturer: SONOFF
+    model: TRVZB
+    deviceProfileName: sonoff-trvzb-ext
+  - id: "SONOFF/TRV-ZBT"
+    deviceLabel: SONOFF TRV-ZBT
+    manufacturer: SONOFF
+    model: TRV-ZBT
+    deviceProfileName: sonoff-trvzb-ext
+  # SNZB-02P reports manufacturer "eWeLink" (as in the official SmartThings
+  # "Zigbee Humidity Sensor" driver); the SONOFF entry covers newer firmware.
+  - id: "eWeLink/SNZB-02P"
+    deviceLabel: SONOFF SNZB-02P
+    manufacturer: eWeLink
+    model: SNZB-02P
+    deviceProfileName: sonoff-snzb02p-ext
+  - id: "SONOFF/SNZB-02P"
+    deviceLabel: SONOFF SNZB-02P
+    manufacturer: SONOFF
+    model: SNZB-02P
+    deviceProfileName: sonoff-snzb02p-ext
+# Any Zigbee temperature sensor (cluster 0x0402) can be switched to this driver
+# and used as a valve's temperature source.
+zigbeeGeneric:
+  - id: "ExtTempHumiditySensor"
+    deviceLabel: Zigbee Temperature Sensor
+    clusters:
+      server:
+        - 0x0402 # Temperature Measurement
+        - 0x0405 # Relative Humidity Measurement
+    deviceProfileName: sonoff-snzb02p-ext
+  - id: "ExtTempSensor"
+    deviceLabel: Zigbee Temperature Sensor
+    clusters:
+      server:
+        - 0x0402 # Temperature Measurement
+    deviceProfileName: zigbee-temp-ext

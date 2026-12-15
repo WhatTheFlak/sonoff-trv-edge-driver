@@ -1,0 +1,6 @@
+{
+  "tag": "pl",
+  "label": "Otwarcie w spoczynku (%)",
+  "description": "Tylko przy wyłączonym PID. 0 = zawór zamknięty, gdy nie grzeje.",
+  "options": {}
+}

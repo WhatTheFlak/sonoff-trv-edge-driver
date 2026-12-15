@@ -1,0 +1,10 @@
+{
+  "name": "childLock",
+  "title": "Child lock",
+  "description": "Disables the buttons on the valve.",
+  "required": false,
+  "preferenceType": "boolean",
+  "definition": {
+    "default": false
+  }
+}

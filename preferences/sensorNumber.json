@@ -1,0 +1,21 @@
+{
+  "name": "sensorNumber",
+  "title": "Sensor number",
+  "description": "Select the same number in a valve's 'Temperature sensor' setting to link them.",
+  "required": false,
+  "preferenceType": "enumeration",
+  "definition": {
+    "options": {
+      "none": "None",
+      "n1": "1",
+      "n2": "2",
+      "n3": "3",
+      "n4": "4",
+      "n5": "5",
+      "n6": "6",
+      "n7": "7",
+      "n8": "8"
+    },
+    "default": "none"
+  }
+}

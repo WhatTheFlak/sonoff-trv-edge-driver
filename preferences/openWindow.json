@@ -1,0 +1,10 @@
+{
+  "name": "openWindow",
+  "title": "Open window detection",
+  "description": "The valve stops heating when the temperature drops by more than 1.5 °C within 5 minutes.",
+  "required": false,
+  "preferenceType": "boolean",
+  "definition": {
+    "default": false
+  }
+}

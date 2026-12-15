@@ -1,0 +1,34 @@
+{
+  "tag": "pl",
+  "label": "Termometr",
+  "description": "Termometr o tym numerze (ustawienie w termometrze). Automatycznie = jedyny termometr w tym sterowniku.",
+  "options": {
+    "auto": {
+      "label": "Automatycznie (jedyny termometr)"
+    },
+    "s1": {
+      "label": "Termometr 1"
+    },
+    "s2": {
+      "label": "Termometr 2"
+    },
+    "s3": {
+      "label": "Termometr 3"
+    },
+    "s4": {
+      "label": "Termometr 4"
+    },
+    "s5": {
+      "label": "Termometr 5"
+    },
+    "s6": {
+      "label": "Termometr 6"
+    },
+    "s7": {
+      "label": "Termometr 7"
+    },
+    "s8": {
+      "label": "Termometr 8"
+    }
+  }
+}

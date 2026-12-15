@@ -1,0 +1,10 @@
+{
+  "name": "smartControl",
+  "title": "Smart temperature control (PID)",
+  "description": "The valve chooses the opening degree itself. When on, the three settings below have no effect.",
+  "required": false,
+  "preferenceType": "boolean",
+  "definition": {
+    "default": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "tag": "pl",
+  "label": "Synchronizacja temperatury (min)",
+  "description": "Co ile minut ponawiać wysłanie temperatury do głowicy, nawet gdy się nie zmieniła. Zmiany idą od razu.",
+  "options": {}
+}

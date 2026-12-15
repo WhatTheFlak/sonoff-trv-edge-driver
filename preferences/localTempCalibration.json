@@ -1,0 +1,12 @@
+{
+  "name": "localTempCalibration",
+  "title": "Built-in sensor calibration (°C)",
+  "description": "Offset for the valve's built-in sensor. Matters when the external sensor is off.",
+  "required": false,
+  "preferenceType": "number",
+  "definition": {
+    "minimum": -10,
+    "maximum": 10,
+    "default": 0
+  }
+}
