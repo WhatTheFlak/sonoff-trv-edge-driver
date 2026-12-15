@@ -41,7 +41,7 @@ used, because an Edge driver only sees its own devices.
 
 ## Installation
 
-1. Open the channel invitation link from the SmartThings Community thread for this driver.
+1. Open the channel invitation: <https://bestow-regional.api.smartthings.com/invite/QrjpGL6Na4lq>
 2. Enroll your hub and install **SONOFF TRV with external sensor**.
 3. In the SmartThings app, on each device: ⋮ → *Driver* → *Select different driver* →
    **SONOFF TRV with external sensor**.
